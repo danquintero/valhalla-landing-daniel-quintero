@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Valhalla</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+</head>
+
+<body class="bg-[#0D121C] text-white" style="font-family: 'Inter', sans-serif;">
+
+  <header id="home" class="p-5">
+    <div class="max-w-5xl mx-auto flex flex-col md:flex-row md:justify-between md:items-center gap-3">
+      <a href="#home" class="text-xl font-bold">Valhalla</a>
+      <nav>
+        <ul class="flex flex-wrap gap-4 text-sm text-[#8A93A6]">
+          <li><a href="#home" class="hover:text-[#D6F98A]">Inicio</a></li>
+          <li><a href="#about" class="hover:text-[#D6F98A]">Nosotros</a></li>
+          <li><a href="#services" class="hover:text-[#D6F98A]">Servicios</a></li>
+          <li><a href="#faq" class="hover:text-[#D6F98A]">Preguntas</a></li>
+          <li><a href="#testimonials" class="hover:text-[#D6F98A]">Testimonios</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="px-5 py-20 text-center">
+      <h1 class="text-4xl md:text-5xl font-bold max-w-2xl mx-auto">
+        <span class="text-[#D6F98A]">Soluciones inteligentes para hacer crecer</span>
+        tu negocio en línea
+      </h1>
+      <p class="text-[#8A93A6] max-w-xl mx-auto mt-6">Auditamos tu código, detectamos riesgos antes de que lleguen a
+        producción y te ayudamos a lanzar software confiable.</p>
+      <form class="flex flex-col md:flex-row gap-2 max-w-md mx-auto mt-8">
+        <label for="email" class="sr-only">Correo electrónico</label>
+        <input type="email" id="email" required
+          class="flex-1 bg-transparent border border-[#8A93A6] rounded-full px-5 py-3">
+        <button type="submit"
+          class="bg-[#D6F98A] text-[#0D121C] font-semibold rounded-full px-6 py-3 hover:opacity-80">Suscribirme</button>
+      </form>
+    </section>
+
+    <section id="about" class="px-5 py-16">
+      <div class="max-w-5xl mx-auto grid md:grid-cols-2 gap-10 items-center">
+        <div>
+          <p class="inline-block bg-[#D6F98A]/10 text-[#D6F98A] text-xs rounded-full px-3 py-1 mb-3">Nosotros</p>
+          <h2 class="text-3xl font-semibold mb-4">El mejor lugar para auditar tu software</h2>
+          <p class="text-[#8A93A6]">Combinamos revisiones humanas y herramientas automáticas para encontrar errores,
+            vulnerabilidades y deuda técnica. Te entregamos un reporte claro, con prioridades y pasos concretos para
+            corregir.</p>
+          <a href="#services"
+            class="inline-block mt-6 bg-[#D6F98A] text-[#0D121C] font-semibold rounded-full px-6 py-3 hover:opacity-80">Conoce
+            más →</a>
+        </div>
+        <img src="assets/img/programador.jpg" alt="Programador" class="w-full rounded-3xl">
+      </div>
+    </section>
+
+    <section id="services" class="px-5 py-16">
+      <div class="max-w-5xl mx-auto grid md:grid-cols-2 gap-10">
+        <div>
+          <p class="inline-block bg-[#D6F98A]/10 text-[#D6F98A] text-xs rounded-full px-3 py-1 mb-3">Cómo funciona</p>
+          <h2 class="text-3xl font-semibold mb-4">Acompañamos a equipos en toda Latinoamérica</h2>
+          <p class="text-[#8A93A6]">Startups, agencias y áreas de TI confían en nosotros para mantener su software sano
+            mientras crecen.</p>
+        </div>
+        <ul class="flex flex-col gap-6">
+          <li>
+            <h3 class="text-lg font-semibold">Publicación</h3>
+            <p class="text-[#8A93A6]">Planea, revisa y publica cada versión con controles de calidad automáticos.</p>
+          </li>
+          <li>
+            <h3 class="text-lg font-semibold">Analítica</h3>
+            <p class="text-[#8A93A6]">Mide el rendimiento de tu aplicación y recibe reportes fáciles de entender.</p>
+          </li>
+          <li>
+            <h3 class="text-lg font-semibold">Acompañamiento</h3>
+            <p class="text-[#8A93A6]">Un auditor asignado resuelve tus dudas y revisa contigo cada hallazgo.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="faq" class="px-5 py-16">
+      <div class="max-w-5xl mx-auto grid md:grid-cols-2 gap-10 items-center">
+
+        <div>
+          <h2 class="sr-only">Preguntas frecuentes</h2>
+
+          <details class="group border-t border-b border-[#1C2333]">
+            <summary
+              class="flex justify-between items-center py-5 font-medium cursor-pointer list-none hover:text-[#D6F98A]">
+              ¿Cómo me registro en el servicio?
+              <span
+                class="bg-[#D6F98A] text-[#0D121C] rounded-full w-5 h-5 flex items-center justify-center font-bold group-open:rotate-45">+</span>
+            </summary>
+            <p class="pb-5 text-[#8A93A6]">Déjanos tu correo y un asesor te contactará en menos de 24 horas.</p>
+          </details>
+
+          <details class="group border-b border-[#1C2333]">
+            <summary
+              class="flex justify-between items-center py-5 font-medium cursor-pointer list-none hover:text-[#D6F98A]">
+              ¿Qué debo preparar antes de empezar?
+              <span
+                class="bg-[#D6F98A] text-[#0D121C] rounded-full w-5 h-5 flex items-center justify-center font-bold group-open:rotate-45">+</span>
+            </summary>
+            <p class="pb-5 text-[#8A93A6]">Acceso de lectura a tu repositorio y una breve descripción de tu producto.
+            </p>
+          </details>
+
+          <details class="group border-b border-[#1C2333]">
+            <summary
+              class="flex justify-between items-center py-5 font-medium cursor-pointer list-none hover:text-[#D6F98A]">
+              ¿Mi empresa necesita un equipo técnico propio?
+              <span
+                class="bg-[#D6F98A] text-[#0D121C] rounded-full w-5 h-5 flex items-center justify-center font-bold group-open:rotate-45">+</span>
+            </summary>
+            <p class="pb-5 text-[#8A93A6]">No. Nuestro reporte está pensado para que cualquier persona del negocio
+              entienda las prioridades.</p>
+          </details>
+        </div>
+
+        <aside class="flex flex-col gap-4">
+          <h2 class="text-3xl font-semibold">¿Cómo podemos ayudarte?</h2>
+          <p class="text-[#8A93A6]">Suscríbete a nuestro boletín y recibe novedades sobre seguridad y buenas prácticas.
+          </p>
+          <form class="flex flex-col md:flex-row gap-2">
+            <label for="newsletter-email" class="sr-only">Correo electrónico</label>
+            <input type="email" id="newsletter-email" placeholder="ejemplo@correo.com" required
+              class="flex-1 bg-transparent border border-[#8A93A6] rounded-full px-5 py-3">
+            <button type="submit"
+              class="bg-[#D6F98A] text-[#0D121C] font-semibold rounded-full px-6 py-3 hover:opacity-80">Suscribirme</button>
+          </form>
+        </aside>
+
+      </div>
+    </section>
+
+    <section id="testimonials" class="px-5 py-16">
+      <div class="max-w-5xl mx-auto">
+
+        <div class="flex flex-col md:flex-row md:justify-between md:items-end gap-4 mb-10">
+          <div>
+            <p class="inline-block bg-[#D6F98A]/10 text-[#D6F98A] text-xs rounded-full px-3 py-1 mb-3">Testimonios</p>
+            <h2 class="text-3xl font-semibold">Lo que dicen nuestros clientes</h2>
+          </div>
+          <nav aria-label="Seleccionar testimonio" class="flex gap-3">
+            <a href="#testimonial-1"
+              class="w-11 h-11 rounded-full bg-[#1C2333] flex items-center justify-center hover:bg-[#D6F98A] hover:text-[#0D121C]">1</a>
+            <a href="#testimonial-2"
+              class="w-11 h-11 rounded-full bg-[#1C2333] flex items-center justify-center hover:bg-[#D6F98A] hover:text-[#0D121C]">2</a>
+            <a href="#testimonial-3"
+              class="w-11 h-11 rounded-full bg-[#1C2333] flex items-center justify-center hover:bg-[#D6F98A] hover:text-[#0D121C]">3</a>
+          </nav>
+        </div>
+
+        <ul class="flex gap-6 overflow-x-auto snap-x snap-mandatory pb-4">
+          <li id="testimonial-1"
+            class="snap-start shrink-0 w-[85%] md:w-[48%] lg:w-[32%] bg-[#1C2333] rounded-3xl p-6 target:bg-[#D6F98A] target:text-[#0D121C]">
+            <figure>
+              <figcaption class="mb-4">
+                <cite class="block font-semibold not-italic">Amelia Ortiz</cite>
+                <span class="text-sm opacity-75">Gerente general</span>
+              </figcaption>
+              <blockquote>
+                <p>Encontraron en una semana problemas que llevábamos meses sin ver. El reporte fue clarísimo.</p>
+              </blockquote>
+            </figure>
+          </li>
+          <li id="testimonial-2"
+            class="snap-start shrink-0 w-[85%] md:w-[48%] lg:w-[32%] bg-[#1C2333] rounded-3xl p-6 target:bg-[#D6F98A] target:text-[#0D121C]">
+            <figure>
+              <figcaption class="mb-4">
+                <cite class="block font-semibold not-italic">Jacobo Restrepo</cite>
+                <span class="text-sm opacity-75">CTO</span>
+              </figcaption>
+              <blockquote>
+                <p>Su revisión nos ayudó a lanzar la nueva versión sin incidentes. Ahora auditamos cada trimestre.</p>
+              </blockquote>
+            </figure>
+          </li>
+          <li id="testimonial-3"
+            class="snap-start shrink-0 w-[85%] md:w-[48%] lg:w-[32%] bg-[#1C2333] rounded-3xl p-6 target:bg-[#D6F98A] target:text-[#0D121C]">
+            <figure>
+              <figcaption class="mb-4">
+                <cite class="block font-semibold not-italic">Mariana Quintero</cite>
+                <span class="text-sm opacity-75">Líder de producto</span>
+              </figcaption>
+              <blockquote>
+                <p>Por fin un reporte técnico que todo el equipo entiende. Las prioridades quedaron claras desde el día
+                  uno.</p>
+              </blockquote>
+            </figure>
+          </li>
+        </ul>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-[#1E293B] px-5 py-8 text-sm">
+    <div class="max-w-5xl mx-auto flex flex-col md:flex-row md:justify-between items-center gap-4">
+      <p class="text-[#8A93A6]">© 2026 Valhalla. Todos los derechos reservados.</p>
+      <nav>
+        <ul class="flex flex-wrap justify-center gap-6">
+          <li><a href="#about" class="hover:text-[#D6F98A]">Nosotros</a></li>
+          <li><a href="#services" class="hover:text-[#D6F98A]">Servicios</a></li>
+          <li><a href="#testimonials" class="hover:text-[#D6F98A]">Testimonios</a></li>
+          <li><a href="#home" class="hover:text-[#D6F98A]">Volver arriba ↑</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+
+</body>
+
+</html>
